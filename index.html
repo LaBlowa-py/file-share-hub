@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Share Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📁 File Share Hub</h1>
+            <p>Upload, view, and play files - completely free & no login</p>
+        </header>
+
+        <div class="upload-section">
+            <div class="upload-box" id="uploadBox">
+                <p>📤 Drag & drop files here or click to upload</p>
+                <input type="file" id="fileInput" multiple hidden>
+            </div>
+            <small>Supports: .swf (games), .html, .txt, .png, .jpg, .gif, .zip</small>
+        </div>
+
+        <div class="files-section">
+            <h2>📂 Your Files</h2>
+            <div id="fileList" class="file-list"></div>
+        </div>
+
+        <div id="viewer" class="viewer" style="display:none;">
+            <button class="close-btn" onclick="closeViewer()">✕ Close</button>
+            <div id="viewerContent"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+    <script src="app.js"></script>
+</body>
+</html>
